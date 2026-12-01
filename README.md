@@ -49,8 +49,10 @@ sd:/switch/touhou/touhou7/
     ├── touhou7.nro           # Nintendo Switch homebrew executable
     ├── th07.dat          # Main game archive
     ├── thbgm.dat         # Background music archive
-    └── msgothic.ttc      # Japanese font (ships with the Windows release)
+    └── msgothic.ttc      # MS Gothic (C:\Windows\Fonts) - required
 ```
+
+> ⚠️ **`msgothic.ttc` is required:** without it the game does not start. It is not part of the game: copy it from `C:\Windows\Fonts` on any Windows PC.
 
 **Recommended place: `sd:/switch/touhou/touhou7/`.** Keeping every Touhou port in one `sd:/switch/touhou/` folder (`touhou6`, `touhou7`, `touhou8` …) is much tidier than a separate folder per game. Other places still work: the port first looks in its own folder (wherever the NRO is), then for a `th07` / `touhou7` (or `touhou 7`, `pcb`, `perfect cherry blossom`) folder (any capitalisation) directly on the SD card, in `switch/`, `touhou/`, `switch/touhou/`, `games/` or `roms/` — so older layouts keep working.
 
